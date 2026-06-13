@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Feel Matcha - Pilihan Teh Hijau Premium & Makanan Penutup</title>
+    <meta name="description" content="Temukan aneka minuman Matcha Latte, Espresso Fusion, dan hidangan penutup premium seperti Mille Crepes dan Lava Cake di Feel Matcha.">
+    <!-- Link Stylesheet -->
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo" id="brand-logo">
+          <div class="logo-icon">🍃</div>
+          Feel<span>Matcha</span>
+        </a>
+        <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html" id="nav-home">Beranda</a></li>
+          <li><a href="menu.html" id="nav-menu">Menu</a></li>
+          <li><a href="about.html" id="nav-about">Tentang Kami</a></li>
+          <li><a href="contact.html" id="nav-contact">Lokasi & Kontak</a></li>
+          <li><a href="menu.html" class="nav-cta" id="nav-btn-menu">Lihat Menu</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- MENU HEADER SECTION -->
+    <section class="menu-header-section">
+      <div class="container">
+        <span class="section-subtitle">Menu Kami</span>
+        <h1 class="section-title" style="font-size: 2.8rem; margin-bottom: 10px;">Feel Matcha Creations</h1>
+        <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Pilihlah racikan minuman matcha murni favoritmu atau manjakan diri dengan aneka ragam dessert matcha modern yang lezat.</p>
+        
+        <!-- Category Filter Buttons -->
+        <div class="category-filter">
+          <button class="filter-btn active" data-filter="all" id="btn-filter-all">Semua Menu</button>
+          <button class="filter-btn" data-filter="drinks" id="btn-filter-drinks">Drinks (Minuman)</button>
+          <button class="filter-btn" data-filter="desserts" id="btn-filter-desserts">Desserts (Penutup)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU LIST SECTION -->
+    <section class="menu-section">
+      <div class="container">
+        
+        <!-- Drinks Category Section Label -->
+        <div class="category-title" id="title-drinks-cat">Drinks Selection</div>
+        <div class="product-grid" id="drinks-grid">
+          
+          <!-- Drink 1 -->
+          <div class="product-card animate-on-scroll" data-category="drinks">
+            <div class="product-img-wrapper">
+              <img src="/assets/drink_signature_latte.png" alt="Signature Matcha Latte" class="product-image" loading="lazy">
+              <span class="product-tag">Drinks</span>
+            </div>
+            <div class="product-info">
+              <div class="product-rating">★ 4.9 <span>(420)</span></div>
+              <h3 class="product-title">Signature Matcha Latte</h3>
+              <p class="product-description">Matcha bubuk murni kualitas premium yang dipadukan dengan susu segar creamy yang seimbang dan lembut.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp 32.000</span>
+                <button class="product-order-btn">Order</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Drink 2 -->
+          <div class="product-card animate-on-scroll" data-category="drinks">
+            <div class="product-img-wrapper">
+              <img src="/assets/drink_signature_latte.png" alt="Matcha Espresso Fusion" class="product-image" loading="lazy" style="filter: hue-rotate(15deg) saturate(1.2);">
+              <span class="product-tag">Drinks</span>
+            </div>
+            <div class="product-info">
+              <div class="product-rating">★ 4.8 <span>(198)</span></div>
+              <h3 class="product-title">Matcha Espresso Fusion</h3>
+              <p class="product-description">Perpaduan estetik dari shot espresso arabika, susu segar, dan bubuk matcha premium. Memberikan energi ganda.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp 35.000</span>
+                <button class="product-order-btn">Order</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Drink 3 -->
+          <div class="product-card animate-on-scroll" data-category="drinks">
+            <div class="product-img-wrapper">
+              <img src="/assets/hero_matcha.png" alt="Ceremonial Matcha Shot" class="product-image" loading="lazy">
+              <span class="product-tag">Drinks</span>
+            </div>
+            <div class="product-info">
+              <div class="product-rating">★ 4.9 <span>(84)</span></div>
+              <h3 class="product-title">Ceremonial Matcha Shot</h3>
+              <p class="product-description">Seduhan matcha murni kualitas tertinggi (ceremonial grade) menggunakan chasen tradisional. Kaya antioksidan.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp 26.000</span>
+                <button class="product-order-btn">Order</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Drink 4 -->
+          <div class="product-card animate-on-scroll" data-category="drinks">
+            <div class="product-img-wrapper">
+              <img src="/assets/drink_signature_latte.png" alt="Matcha Strawberry Cream" class="product-image" loading="lazy" style="filter: hue-rotate(320deg) saturate(1.4);">
+              <span class="product-tag">Drinks</span>
+            </div>
+            <div class="product-info">
+              <div class="product-rating">★ 4.7 <span>(153)</span></div>
+              <h3 class="product-title">Matcha Strawberry Cream</h3>
+              <p class="product-description">Paduan manis-asam segar selai strawberry asli, susu dingin, dan disiram dengan pure matcha premium di atasnya.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp 36.000</span>
+                <button class="product-order-btn">Order</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts Category Section Label -->
+        <div class="category-title" id="title-desserts-cat">Dessert Delights</div>
+        <div class="product-grid" id="desserts-grid">
+          
+          <!-- Dessert 1 -->
+          <div class="product-card animate-on-scroll" data-category="desserts">
+            <div class="product-img-wrapper">
+              <img src="/assets/dessert_mille_crepes.png" alt="Matcha Mille Crepes" class="product-image" loading="lazy">
+              <span class="product-tag">Desserts</span>
+            </div>
+            <div class="product-info">
+              <div class="product-rating">★ 4.8 <span>(312)</span></div>
+              <h3 class="product-title">Matcha Mille Crepes</h3>
+              <p class="product-description">Lapisan crepes tipis bertekstur lembut dengan krim rasa matcha manis-pahit yang pas serta taburan matcha murni di atasnya.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp 38.000</span>
+                <button class="product-order-btn">Order</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dessert 2 -->
+          <div class="product-card animate-on-scroll" data-category="desserts">
+            <div class="product-img-wrapper">
+              <img src="/assets/dessert_soft_serve.png" alt="Matcha Soft Serve" class="product-image" loading="lazy">
+              <span class="product-tag">Desserts</span>
+            </div>
+            <div class="product-info">
+              <div class="product-rating">★ 4.9 <span>(285)</span></div>
+              <h3 class="product-title">Matcha Soft Serve</h3>
+              <p class="product-description">Es krim lembut premium rasa matcha autentik dengan perpaduan manis gurih khas Uji Kyoto yang memanjakan lidah.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp 28.000</span>
+                <button class="product-order-btn">Order</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dessert 3 -->
+          <div class="product-card animate-on-scroll" data-category="desserts">
+            <div class="product-img-wrapper">
+              <img src="/assets/dessert_mille_crepes.png" alt="Matcha Lava Cake" class="product-image" loading="lazy" style="filter: saturate(0.8) contrast(1.1);">
+              <span class="product-tag">Desserts</span>
+            </div>
+            <div class="product-info">
+              <div class="product-rating">★ 4.8 <span>(204)</span></div>
+              <h3 class="product-title">Matcha Lava Cake</h3>
+              <p class="product-description">Kue cokelat panggang dengan lelehan lava matcha hangat dan legit di dalamnya. Disajikan dengan taburan gula halus.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp 34.000</span>
+                <button class="product-order-btn">Order</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dessert 4 -->
+          <div class="product-card animate-on-scroll" data-category="desserts">
+            <div class="product-img-wrapper">
+              <img src="/assets/roti.jpg" alt="Matcha Croissant" class="product-image" loading="lazy" style="filter: sepia(0.2) saturate(1.3);">
+              <span class="product-tag">Desserts</span>
+            </div>
+            <div class="product-info">
+              <div class="product-rating">★ 4.6 <span>(92)</span></div>
+              <h3 class="product-title">Matcha Croissant</h3>
+              <p class="product-description">Croissant mentega yang renyah dan flaking di luar, dengan filling krim matcha lembut manis yang berlimpah di dalam.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp 25.000</span>
+                <button class="product-order-btn">Order</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h3>🍃 Feel<span>Matcha</span></h3>
+            <p>Destinasi utama penikmat matcha modern yang menyajikan cita rasa otentik teh hijau Jepang berkualitas premium.</p>
+            <div class="social-links">
+              <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+              <a href="#" class="social-icon" aria-label="Twitter">🐦</a>
+              <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+              <a href="#" class="social-icon" aria-label="TikTok">🎵</a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="menu.html">Menu Matcha</a></li>
+              <li><a href="about.html">Tentang Kami</a></li>
+              <li><a href="contact.html">Lokasi & Store</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Cabang Utama</h4>
+            <ul>
+              <li><a href="contact.html">Feel Matcha Jakarta</a></li>
+              <li><a href="contact.html">Feel Matcha Depok (New)</a></li>
+              <li><a href="contact.html">Feel Matcha Bandung</a></li>
+              <li><a href="contact.html">Feel Matcha Surabaya</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Jam Operasional</h4>
+            <ul>
+              <li><span style="font-size: 0.85rem; color: #9ca3af;">Senin - Jumat: 09:00 - 21:00</span></li>
+              <li><span style="font-size: 0.85rem; color: #9ca3af;">Sabtu - Minggu: 08:00 - 22:00</span></li>
+              <li><span style="font-size: 0.85rem; color: #9ca3af;">WhatsApp: +62 812-3456-7890</span></li>
+              <li><span style="font-size: 0.85rem; color: #9ca3af;">Email: hello@feelmatcha.com</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Feel Matcha Indonesia. All Rights Reserved. Crafted with 💚 for Matcha Lovers.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ORDER SUCCESS MODAL -->
+    <div class="modal-overlay" id="order-success-modal">
+      <div class="modal-content">
+        <div class="modal-icon">🍵</div>
+        <h3>Pesanan Ditambahkan!</h3>
+        <p>Anda telah memilih <strong id="modal-product-name">Produk</strong>. CS kami akan segera mengarahkan Anda ke sistem kasir/pembayaran online WhatsApp.</p>
+        <button class="btn btn-primary" id="close-modal-btn" style="width: 100%;">Lanjutkan Belanja</button>
+      </div>
+    </div>
+
+    <!-- Script JavaScript -->
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
